@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0; 
+}
+body{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+header{
+    background: chartreuse;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 25px 0 25px;
+}
+
+.navbar{
+    justify-content: space-around;
+    width: 50%;
+    padding-top: 5px;
+}
+.navbar a{
+    margin-left: 15px;
+}
+.main{
+    background: cadetblue;
+    width: 100%;
+    min-height:100vh ;
+}
+.contain{
+    width: 100%;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.circle{
+    position: relative;
+    top: -92px;
+    background: transparent;
+    width: calc(--i) * 2.5vmin;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    border: 15px solid rgb(0,255,13);
+    transform-style: preserve-3d;
+    transform: rotateX(70deg) translateZ(50px);
+    animation: animate 3s ease-in-out calc(var(--i) * 0.08s) infinite;
+    box-shadow: 0 0 15px rgb(124,124,124),
+    inset0 0 15px rgb(124,124,124);
+}
+
+@keyframes animate {
+    0%,
+    100%{
+        transform: rotateX(70deg) translateZ(50px)
+        translateyY(50px);
+        filter: hue-rotate(0);
+    }
+    100%{
+        transform: rotateX(70deg) translateZ(50px)
+        translateyY(-50vmin);
+        filter: hue-rotate(360deg);
+    }
+}
